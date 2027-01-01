@@ -154,7 +154,7 @@ export function ContactSection() {
             className="mt-20 pt-8 border-t border-border text-center"
           >
             <p className="text-muted-foreground">
-              © 2026 Sanjay Santhanam.
+              © 2027 Sanjay Santhanam.
             </p>
           </motion.footer>
         </div>
